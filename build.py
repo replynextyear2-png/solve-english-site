@@ -9,10 +9,10 @@ import html, json, pathlib, re, sys
 # While it is empty, the page says "Coming soon to iPhone" and its buttons lead to the playable demo.
 APP_STORE_URL = ''
 # Paste the support address here. While it is empty, all pages show a pink mark in its place.
-SUPPORT_EMAIL = ''
+SUPPORT_EMAIL = "support@solveenglish.com"
 DEVELOPER, COUNTRY = 'Vadym Liashchevskyi', 'Türkiye'
 # Both the address below and the support email change when the site moves to its own domain.
-SITE_URL = 'https://replynextyear2-png.github.io/solve-english-site/'
+SITE_URL = "https://solveenglish.com/"
 
 ROOT = pathlib.Path(__file__).resolve().parent
 OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT

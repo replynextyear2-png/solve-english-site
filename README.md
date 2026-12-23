@@ -10,7 +10,7 @@ Static pages: home, support, privacy policy, terms of use. No framework, no trac
 
 **When the app is out:** paste the App Store link into `APP_STORE_URL` in `build.py` and run it. The install buttons, and an install bar on phones, appear by themselves; "Coming soon to iPhone" goes away.
 
-`support.html`, `privacy.html` and `terms.html` are made by the same script from `src/`. Their look is `style.css`. The developer name and country are constants in `build.py`. **Still open:** `SUPPORT_EMAIL` there; until it is filled in, the pages show a pink mark in its place.
+`support.html`, `privacy.html` and `terms.html` are made by the same script from `src/`. Their look is `style.css`. The developer name and country are constants in `build.py`. So are the support email and the site address; `CNAME` holds the domain for GitHub Pages.
 
 Screenshots, covers, portraits and the voice message come from the app. The picture for link previews, `img/og.png`, is a screenshot of `src/og.html` at 1200x630.
 
