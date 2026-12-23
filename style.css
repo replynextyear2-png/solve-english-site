@@ -1,7 +1,7 @@
-/* The look of the app, "film still": black screen, ink blue surfaces, one lamp (orange, the main action) and ice (what the player does). */
+/* The look of the app, "film still": dusk blue screen, lighter cards with a thin light frame, turquoise (the main action) and ice (what the player does). */
 @font-face{font-family:"Libre Caslon Condensed";src:url(fonts/librecaslon-latin-ext.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Libre Caslon Condensed";src:url(fonts/librecaslon-latin.woff2) format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-:root{--bg:#040406;--panel:#142235;--line:#1d3048;--soft:#a3b0c2;--text:#d8e0ea;--lamp:#fa6916;--ice:#9bd8fc;--film:"Libre Caslon Condensed","Times New Roman",serif;--ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--ease:cubic-bezier(.22,1,.36,1);--side:max(22px,calc((100vw - 1200px)/2))}
+:root{--bg:#1b384e;--deep:#0c1e2e;--panel:#294c67;--line:#3c6382;--soft:#c3d3e0;--text:#e4ecf3;--go:#4dffde;--frame:inset 0 0 0 1.5px rgb(214 230 244/.24);--ice:#9bd8fc;--film:"Libre Caslon Condensed","Times New Roman",serif;--ui:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--ease:cubic-bezier(.22,1,.36,1);--side:max(22px,calc((100vw - 1200px)/2))}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{color-scheme:dark;-webkit-text-size-adjust:100%;background:var(--bg)}
@@ -18,13 +18,13 @@ h1,h2,h3{font-family:var(--film);font-weight:400;text-wrap:balance;margin:0}
 h1{font-size:clamp(50px,6.2vw,92px);line-height:.98;letter-spacing:-.012em}
 h2{font-size:clamp(40px,4.6vw,66px);line-height:1.02;letter-spacing:-.008em}
 p{text-wrap:pretty}
-.jump{position:absolute;inset-inline-start:12px;top:-80px;z-index:9;background:#fff;color:#040406;padding:12px 16px;border-radius:12px}.jump:focus{top:12px}
+.jump{position:absolute;inset-inline-start:12px;top:-80px;z-index:9;background:#fff;color:var(--deep);padding:12px 16px;border-radius:12px}.jump:focus{top:12px}
 footer .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;padding-top:26px;padding-bottom:38px;font-size:16px;color:var(--soft)}
 footer nav a{text-decoration:underline}
-.todo{background:var(--lamp);color:#040406;padding:1px 7px;border-radius:5px;font-weight:600}
+.todo{background:var(--go);color:var(--deep);padding:1px 7px;border-radius:5px;font-weight:600}
 
 /* support, privacy, terms: a strip of film, then a quiet page to read */
-.doc header{background:linear-gradient(#04040699,#0404061a 45%,var(--bg)),url(img/film/morning-m.webp) 50% 44%/cover}
+.doc header{background:linear-gradient(#1b384e99,#1b384e1a 45%,var(--bg)),url(img/film/morning-m.webp) 50% 44%/cover}
 .doc header .wrap{display:flex;flex-wrap:wrap;gap:0 28px;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:150px}
 .doc header nav a{color:#fff}.doc header nav a[aria-current]{text-decoration:underline}
 article.wrap{max-width:760px;margin:-56px auto 0;padding:0 22px 90px;position:relative;color:var(--text)}
