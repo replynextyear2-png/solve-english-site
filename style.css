@@ -2,10 +2,12 @@
 @font-face{font-family:"Young Serif";src:url(fonts/young-serif.woff2) format("woff2");font-display:swap}
 :root{--blue:#1123a8;--deep:#0b1470;--in:#2f45d6;--pink:#f7a8c8;--wine:#3b0a22;--soft:#c5ccff;--line:#3d53da}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 html{color-scheme:dark;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--blue);color:#fff;font:18px/1.55 Figtree,system-ui,sans-serif}
 a{color:var(--pink);text-underline-offset:3px}
-a:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:4px}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+.again :focus-visible,.app :focus-visible{outline-color:var(--blue)}
 .wrap{max-width:1060px;margin:0 auto;padding:0 22px}
 header .wrap{display:flex;flex-wrap:wrap;gap:6px 26px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:20px}
 .name{font:24px/1 "Young Serif",Georgia,serif;color:#fff;text-decoration:none;padding:10px 0}
@@ -15,32 +17,19 @@ nav a:hover,nav a[aria-current]{color:#fff;text-decoration:underline}
 h1,h2{font-family:"Young Serif",Georgia,serif;font-weight:400;text-wrap:balance}
 h1{font-size:clamp(40px,6.4vw,72px);line-height:1.04;margin:0 0 22px;letter-spacing:-.01em}
 h2{font-size:clamp(25px,3.2vw,34px);line-height:1.2;margin:0 0 12px}
-.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center;padding-top:44px;padding-bottom:84px}
-.lead{font-size:20px;color:var(--soft);max-width:33em;margin:0 0 22px}
-.soon{margin:0;font-weight:600}
-.chat{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
-.chat li{max-width:85%;padding:11px 16px;border-radius:20px 20px 20px 5px;background:var(--in);align-self:flex-start}
-.chat .me{align-self:flex-end;background:var(--pink);color:var(--wine);border-radius:20px 20px 5px 20px}
-.chat .when{background:none;color:var(--soft);font-size:15px;align-self:center;padding:0 0 4px}
-.chat mark{background:none;color:inherit;border-bottom:3px solid var(--pink);font-weight:650}
-.chat .gloss{background:none;border:1px dashed var(--soft);color:var(--soft);font-size:16px;border-radius:14px;margin:0 0 6px 18px;padding:8px 14px}
-.chat .gloss b{color:#fff}
-.how{background:var(--deep);padding:72px 0}
-.how .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
-.how p{margin:0;color:var(--soft)}
-.series{padding-top:76px;padding-bottom:84px}
-.series dl{margin:26px 0 0;border-top:1px solid var(--line)}
-.series div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:4px 36px;padding:22px 0;border-bottom:1px solid var(--line)}
-.series dt{font:25px/1.25 "Young Serif",Georgia,serif}
-.series dd{margin:0;color:var(--soft)}
 article.wrap{max-width:744px;padding-top:36px;padding-bottom:84px}
 article h1{font-size:clamp(36px,5.4vw,54px)}
 article h2{font-size:25px;margin-top:42px}
-article p,article li{color:#e4e8ff}
 article ul{padding-left:20px}
 article li{margin:8px 0}
-.date{color:var(--soft)}
+.date{color:#6e655c}
 .todo{background:var(--pink);color:var(--wine);padding:1px 7px;border-radius:5px;font-weight:650}
 footer{border-top:1px solid var(--line)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:6px 26px;justify-content:space-between;padding-top:22px;padding-bottom:34px;font-size:16px;color:var(--soft)}
-@media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:22px;padding-bottom:60px}.how .wrap{grid-template-columns:minmax(0,1fr);gap:30px}.how{padding:54px 0}.series div{grid-template-columns:minmax(0,1fr)}}
+footer .wrap{display:flex;align-items:center;flex-wrap:wrap;gap:6px 26px;justify-content:space-between;padding-top:22px;padding-bottom:34px;font-size:16px;color:var(--soft)}
+footer nav a{text-decoration:underline;text-underline-offset:3px}
+.jump{position:absolute;inset-inline-start:12px;top:-80px;z-index:9;background:#fff;color:var(--blue);padding:12px 16px;border-radius:12px}.jump:focus{top:12px}
+/* support, privacy, terms: night at the top, paper to read on */
+.doc{background:#fffdf9;color:#1e1a17;color-scheme:light}
+.doc header{height:210px;background:url(img/harbor.svg) 0 100%/auto 130px no-repeat,linear-gradient(#090c20,#2b2a5c)}
+.doc main a{color:var(--blue)}.doc main :focus-visible{outline-color:var(--blue)}
+.doc footer{background:#1f2442;border:0}

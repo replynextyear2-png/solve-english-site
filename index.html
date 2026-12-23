@@ -1,46 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<!-- Made by build.py from src/home.html and i18n/. Edit those, not this file. -->
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Solve English: learn English through a mystery</title>
-<meta name="description" content="An iPhone app for English learners. Read the messages, hear the voices and solve the mystery.">
-<meta name="theme-color" content="#1123a8">
+<title>Solve English: learn English by solving a mystery</title>
+<meta name="description" content="An iPhone mystery game for adults who are learning English. Read messages meant for someone else, hear the voices, find the clues. The first story is free.">
+<meta name="theme-color" content="#090c20">
+<link rel="canonical" href="https://replynextyear2-png.github.io/solve-english-site/">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://replynextyear2-png.github.io/solve-english-site/">
+<meta property="og:site_name" content="Solve English">
+<meta property="og:title" content="Learn English by reading someone else’s messages">
+<meta property="og:description" content="A mystery game for iPhone. Play the first minute here.">
+<meta property="og:image" content="https://replynextyear2-png.github.io/solve-english-site/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/young-serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<header><div class="wrap"><a class="name" href="./">Solve English</a><nav aria-label="Main"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav></div></header>
-<main>
+<a class="jump" href="#main">Skip to the main content</a>
+<div class="night">
+<svg class="stars" viewBox="0 0 1440 520" preserveAspectRatio="xMinYMin slice" aria-hidden="true"><g fill="#fff"><circle cx="0" cy="0" r="0.8"/><circle cx="226" cy="90" r="1.3"/><circle cx="510" cy="254" r="1.8"/><circle cx="852" cy="492" r="0.8"/><circle cx="1252" cy="284" r="1.3"/><circle cx="270" cy="150" r="1.8"/><circle cx="786" cy="90" r="0.8"/><circle cx="1360" cy="104" r="1.3"/><circle cx="552" cy="192" r="1.8"/><circle cx="1242" cy="354" r="0.8"/><circle cx="550" cy="70" r="1.3"/><circle cx="1356" cy="380" r="1.8"/><circle cx="780" cy="244" r="0.8"/><circle cx="262" cy="182" r="1.3"/><circle cx="1242" cy="194" r="1.8"/><circle cx="840" cy="280" r="0.8"/><circle cx="496" cy="440" r="1.3"/><circle cx="210" cy="154" r="1.8"/><circle cx="1422" cy="462" r="0.8"/><circle cx="1252" cy="324" r="1.3"/><circle cx="1140" cy="260" r="1.8"/><circle cx="1086" cy="270" r="0.8"/><circle cx="1090" cy="354" r="1.3"/><circle cx="1152" cy="512" r="1.8"/><circle cx="1272" cy="224" r="0.8"/><circle cx="10" cy="10" r="1.3"/><circle cx="246" cy="390" r="1.8"/><circle cx="540" cy="324" r="0.8"/><circle cx="892" cy="332" r="1.3"/><circle cx="1302" cy="414" r="1.8"/><circle cx="330" cy="50" r="0.8"/><circle cx="856" cy="280" r="1.3"/><circle cx="0" cy="64" r="1.8"/><circle cx="642" cy="442" r="0.8"/><circle cx="1342" cy="374" r="1.3"/><circle cx="660" cy="380" r="1.8"/><circle cx="36" cy="460" r="0.8"/><circle cx="910" cy="94" r="1.3"/><circle cx="402" cy="322" r="1.8"/><circle cx="1392" cy="104" r="0.8"/><circle cx="1000" cy="480" r="1.3"/><circle cx="666" cy="410" r="1.8"/><circle cx="390" cy="414" r="0.8"/><circle cx="172" cy="492" r="1.3"/><circle cx="12" cy="124" r="1.8"/><circle cx="1350" cy="350" r="0.8"/><circle cx="1306" cy="130" r="1.3"/><circle cx="1320" cy="504" r="1.8"/><circle cx="1392" cy="432" r="0.8"/><circle cx="82" cy="434" r="1.3"/><circle cx="270" cy="510" r="1.8"/><circle cx="516" cy="140" r="0.8"/><circle cx="820" cy="364" r="1.3"/><circle cx="1182" cy="142" r="1.8"/><circle cx="162" cy="514" r="0.8"/><circle cx="640" cy="440" r="1.3"/><circle cx="1176" cy="440" r="1.8"/><circle cx="330" cy="514" r="0.8"/><circle cx="982" cy="142" r="1.3"/><circle cx="252" cy="364" r="1.8"/><circle cx="1020" cy="140" r="0.8"/><circle cx="406" cy="510" r="1.3"/><circle cx="1290" cy="434" r="1.8"/><circle cx="792" cy="432" r="0.8"/></g></svg>
+<svg class="coast" viewBox="0 0 1440 320" aria-hidden="true"><defs><g id="harbor"><g transform="translate(0 -216)scale(2.3)"><path d="M0 128C22 124 44 132 66 130C96 128 120 140 150 152C176 162 200 172 232 182H0Z" style="fill:var(--l0)"/><path d="M18 182V150l8-7 8 7v5h8v-14l9-8 9 8v8h5v-13l9-7 9 7v14h5v-27l5-13 5 13v20h7v-5l9-8 9 8v14h7v-10l9-7 9 7v12h9v-4l8-6 8 6v7h30v9z" style="fill:var(--l1)"/><path d="M0 170H236L232 184H0Z" style="fill:var(--l1)"/><g fill="#ffce7d" style="opacity:var(--win)"><rect x="26" y="158" width="3.4" height="4.6"/><rect x="33" y="158" width="3.4" height="4.6"/><rect x="47" y="150" width="3.4" height="4.6"/><rect x="54" y="156" width="3.4" height="4.6"/><rect x="70" y="146" width="3.4" height="4.6"/><rect x="77" y="146" width="3.4" height="4.6"/><rect x="70" y="154" width="3.4" height="4.6"/><rect x="95" y="154" width="3.4" height="4.6"/><rect x="102" y="148" width="3.4" height="4.6"/><rect x="118" y="157" width="3.4" height="4.6"/><rect x="131" y="153" width="3.4" height="4.6"/><rect x="138" y="160" width="3.4" height="4.6"/><rect x="156" y="162" width="3.4" height="4.6"/><rect x="170" y="165" width="3.4" height="4.6"/></g></g><path d="M0 200H5000V320H0Z" style="fill:var(--w0)"/><g transform="translate(0 -216)scale(2.3)"><g class="glints" style="opacity:var(--win)"><path d="M24 188h8M25 196h6M26 209h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/><path d="M31 191h8M32 201h6M33 213h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/><path d="M45 194h8M46 206h6M47 217h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity=".65"/><path d="M52 197h8M53 196h6M54 221h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/><path d="M68 188h8M69 201h6M70 225h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/><path d="M75 191h8M76 206h6M77 209h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity=".65"/><path d="M68 194h8M69 196h6M70 213h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/><path d="M93 197h8M94 201h6M95 217h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/><path d="M100 188h8M101 206h6M102 221h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity=".65"/><path d="M116 191h8M117 196h6M118 225h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/><path d="M129 194h8M130 201h6M131 209h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/><path d="M136 197h8M137 206h6M138 213h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity=".65"/><path d="M154 188h8M155 196h6M156 217h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/><path d="M168 191h8M169 201h6M170 221h5" stroke="#ffce7d" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/></g><g transform="translate(24 0)"><g style="fill:var(--l1)"><path d="M212 181l2-34 2 34zM226 182l2-26 2 26z"/><path d="M204 180h22l-4 8h-15zM222 183h16l-3 6h-10z"/></g></g></g></g></defs><use href="#harbor"/></svg>
+<svg class="head" viewBox="0 0 360 320" aria-hidden="true"><defs><linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="-760" y2="0"><stop offset="0" stop-color="#fff0c4" stop-opacity=".6"/><stop offset=".45" stop-color="#fff0c4" stop-opacity=".2"/><stop offset="1" stop-color="#fff0c4" stop-opacity="0"/></linearGradient></defs><g transform="translate(-537 -216)scale(2.3)"><path d="M390 118C372 116 352 124 334 138C312 154 286 166 250 181H390Z" style="fill:var(--l0)"/></g><path d="M291 72l4-62h14l4 62z" style="fill:var(--l1)"/><path d="M289 10h26v-5h-26zM294 5h16v-13h-16zM292 -8l10 -8 10 8z" style="fill:var(--l1)"/><g transform="translate(302 -2)"><path class="beam" d="M0 -3L-760 -42V42L0 3Z" fill="url(#beam)"/><circle r="4.500" fill="#ffe6a3"/></g></svg>
+<header><div class="wrap"><a class="name" href="./">Solve English</a></div></header>
+<main id="main">
 <div class="wrap hero">
-<div>
-<h1>These messages weren’t meant for you.</h1>
-<p class="lead">Solve English is a mystery you play as a chat. Your new phone number used to belong to somebody else, and people are still writing to it. Understand the English and you can work out what happened.</p>
-<p class="soon">Coming to iPhone. The whole first story is free.</p>
+<div class="say">
+<h1>Learn English by reading someone else’s messages</h1>
+<p class="lead">Solve English is a mystery game for iPhone, for adults with intermediate English. A woman is missing. Her sister is writing to your number. The clues are in the English.</p>
+<p class="why">No word drills. You learn a phrase because you need it to find her.</p>
+<div class="cta"><a class="btn" href="#play" data-play>Play the first minute</a><span class="soon">Coming soon to iPhone</span></div>
 </div>
-<ol class="chat" aria-label="The first messages of the story">
-<li class="when">Tuesday, 2:13 AM</li>
-<li>Mia??</li>
-<li>Please pick up. I’ve been calling you all day</li>
-<li class="me">I’m not Mia. I just got this number.</li>
-<li>Oh no. So it’s not her number anymore. I’m so sorry</li>
-<li>Nobody can <mark>get in touch</mark> with her. Not her friends, not me</li>
-<li class="gloss"><b>get in touch</b> to contact somebody</li>
-</ol>
+<section class="chat" id="play" aria-label="Playable demo: the first messages of story 1" tabindex="-1">
+<div class="top"><span class="av" id="av"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="19" r="6.5" fill="none" stroke="#fff" stroke-width="3"/><path d="M12 38c1-8 6-11 12-11s11 3 12 11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></span><p><b id="who" dir="ltr">+1 (555) 014-2271</b><small id="sub">Unknown number</small></p></div>
+<div class="feed" id="feed" role="log" aria-live="polite" tabindex="0" lang="en" dir="ltr" aria-label="Playable demo: the first messages of story 1">
+<p class="sys">Tuesday, 2:13 AM</p>
+<p class="sys">14 missed calls from this number.</p>
+<p class="m in a1">Mia??</p>
+<p class="m in a2">Please pick up. I’ve been calling you all day</p>
+<p class="m in a3">Why won’t you pick up??</p>
 </div>
-<section class="how" aria-label="How it works"><div class="wrap">
-<div><h2>Read and listen</h2><p>Messages, voice notes, photos and handwritten letters. Every character has a voice. Tap a line when you need help in your language.</p></div>
-<div><h2>Find the clue</h2><p>The answer is always in the English you have seen. Sometimes one small word changes everything.</p></div>
-<div><h2>Answer for yourself</h2><p>Write replies and say some of them aloud. The phrases you meet come back later in the story, so they stay with you.</p></div>
-</div></section>
-<section class="wrap series">
-<h2>Two series, six stories</h2>
-<dl>
-<div><dt>Wrong Number</dt><dd>A missing sister, a lighthouse and postcards nobody should be getting. Three stories that begin with one phone number.</dd></div>
-<div><dt>Kind Regards</dt><dd>You are the night chat of a small mountain hotel. The guests are polite, and something is not right.</dd></div>
-</dl>
-<p>For adults and teenagers at about B1 level (intermediate). Help is available in several languages.</p>
+<div class="tray" id="tray" tabindex="-1"><noscript><p class="ask">Turn on JavaScript to answer her here. The rest of this page works without it.</p></noscript></div>
 </section>
+</div>
+</div>
+
+<section class="again"><div class="wrap">
+<div class="txt"><h2>“Get in touch” comes back ten times</h2><p>That is how you learn here. You don’t repeat a phrase in a list. You meet it again in a new message, from a new person, until it feels normal. These are five of the ten times in story 1.</p></div>
+<ul class="lines" lang="en" dir="ltr">
+<li><span class="who h"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 48c2-9 8-13 16-13s14 4 16 13z" fill="#5fb3a8"/><path d="M19 35l5 5 5-5" fill="#fff"/><rect x="21" y="27" width="6" height="7" fill="#e8b48f"/><path d="M13 21c0-8 5-13 11-13s11 5 11 13c0 3-1 6-2 7l-2-9-14 0-2 9c-1-1-2-4-2-7z" fill="#a4441f"/><circle cx="24" cy="21" r="9" fill="#f0c19c"/><path d="M15 19c1-6 5-9 9-9s8 3 9 9c-4-1-9-3-12-6-1 3-3 5-6 6z" fill="#a4441f"/><path d="M33 14c4 0 6 3 5 8-1-2-3-4-5-4z" fill="#a4441f"/><circle cx="21" cy="22" r="1" fill="#3a2418"/><circle cx="27" cy="22" r="1" fill="#3a2418"/><path d="M22 26q2 1 4 0" stroke="#b5654a" stroke-width="1" fill="none" stroke-linecap="round"/></svg><span dir="auto">Hannah</span></span><span class="l">Nobody can</span> <b>get in touch</b> <span class="r">with her.</span></li>
+<li><span class="who h"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 48c2-9 8-13 16-13s14 4 16 13z" fill="#5fb3a8"/><path d="M19 35l5 5 5-5" fill="#fff"/><rect x="21" y="27" width="6" height="7" fill="#e8b48f"/><path d="M13 21c0-8 5-13 11-13s11 5 11 13c0 3-1 6-2 7l-2-9-14 0-2 9c-1-1-2-4-2-7z" fill="#a4441f"/><circle cx="24" cy="21" r="9" fill="#f0c19c"/><path d="M15 19c1-6 5-9 9-9s8 3 9 9c-4-1-9-3-12-6-1 3-3 5-6 6z" fill="#a4441f"/><path d="M33 14c4 0 6 3 5 8-1-2-3-4-5-4z" fill="#a4441f"/><circle cx="21" cy="22" r="1" fill="#3a2418"/><circle cx="27" cy="22" r="1" fill="#3a2418"/><path d="M22 26q2 1 4 0" stroke="#b5654a" stroke-width="1" fill="none" stroke-linecap="round"/></svg><span dir="auto">Hannah</span></span><span class="l">If anyone tries to</span> <b>get in touch</b> <span class="r">with her at this number, could you let me know?</span></li>
+<li><span class="who y"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="19" r="6.5" fill="none" stroke="#fff" stroke-width="3"/><path d="M12 38c1-8 6-11 12-11s11 3 12 11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg><span dir="auto">You</span></span><span class="l">Sure. If anyone</span> <b>gets in touch,</b> <span class="r">I’ll let you know.</span></li>
+<li><span class="who h"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 48c2-9 8-13 16-13s14 4 16 13z" fill="#5fb3a8"/><path d="M19 35l5 5 5-5" fill="#fff"/><rect x="21" y="27" width="6" height="7" fill="#e8b48f"/><path d="M13 21c0-8 5-13 11-13s11 5 11 13c0 3-1 6-2 7l-2-9-14 0-2 9c-1-1-2-4-2-7z" fill="#a4441f"/><circle cx="24" cy="21" r="9" fill="#f0c19c"/><path d="M15 19c1-6 5-9 9-9s8 3 9 9c-4-1-9-3-12-6-1 3-3 5-6 6z" fill="#a4441f"/><path d="M33 14c4 0 6 3 5 8-1-2-3-4-5-4z" fill="#a4441f"/><circle cx="21" cy="22" r="1" fill="#3a2418"/><circle cx="27" cy="22" r="1" fill="#3a2418"/><path d="M22 26q2 1 4 0" stroke="#b5654a" stroke-width="1" fill="none" stroke-linecap="round"/></svg><span dir="auto">Hannah</span></span><span class="l">If he</span> <b>gets in touch</b> <span class="r">again, I want to know</span></li>
+<li><span class="who w"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 48c2-9 8-13 16-13s14 4 16 13z" fill="#6c7a89"/><path d="M20 35l4 6 4-6" fill="#fff"/><path d="M23 37h2l1 9h-4z" fill="#b8423a"/><rect x="21" y="27" width="6" height="7" fill="#e4b28f"/><circle cx="24" cy="21" r="9" fill="#f0c4a2"/><path d="M15 21c0-4 1-6 2-7 0 3 0 5 1 7zm18 0c0-4-1-6-2-7 0 3 0 5-1 7z" fill="#d8d8d8"/><g fill="none" stroke="#3a3a3a" stroke-width="1"><circle cx="20.5" cy="21.5" r="2.6"/><circle cx="27.5" cy="21.5" r="2.6"/><path d="M23 21.5h2"/></g><path d="M20 26q4-2 8 0q-4 2-8 0z" fill="#d8d8d8"/></svg><span dir="auto">D. Whitaker</span></span><span class="l"></span> <b>Get in touch</b> <span class="r">if you ever need a reference!</span></li>
+</ul>
+<div class="recall"><p>Later, the app asks you for a phrase. What did Hannah write at 2:13? It means “answer the phone”.</p><p class="gapline" lang="en" dir="ltr">Please <button id="gap" type="button" aria-label="Show the missing phrase"><span>pick up</span></button>. I’ve been calling you all day</p><p class="small">Your phrases return for review after 1 day, 3 days, a week, and then less and less often.</p></div>
+</div></section>
+
+<section class="app"><div class="wrap"><h2>The story is in English. The help is in your language.</h2>
+<p class="langs">Hints and menus in <span lang="ja">日本語</span>, <span lang="ko">한국어</span>, <span lang="ar" dir="rtl">العربية</span>, <span lang="es">Español</span>, <span lang="pt">Português</span>, <span lang="tr">Türkçe</span>, <span lang="ru">Русский</span>, <span lang="en">English</span>.</p></div>
+<ul class="shots" tabindex="0" aria-label="The story is in English. The help is in your language.">
+<li><img src="img/app-read-ja.webp" width="624" height="1280" loading="lazy" alt="App screen: a chat in English. One message is open and its Japanese translation is under it."><p>Tap a message you don’t understand to see it in your language.</p></li>
+<li><img src="img/app-clue-es.webp" width="624" height="1280" loading="lazy" alt="App screen: the question “When did Mia change her number?” with three answers in English and menus in Spanish."><p>Answer questions about the case. The answer is always in the English you have seen.</p></li>
+<li><img src="img/app-say-pt.webp" width="624" height="1280" loading="lazy" alt="App screen: a speaking task with a microphone button. The instructions are in Portuguese."><p>Say your reply out loud. The app checks your words, not your accent.</p></li>
+<li><img src="img/app-phrase-ar.webp" width="624" height="1280" loading="lazy" alt="App screen: a card for the phrase “get in touch” with its meaning in Arabic."><p>Tap a phrase to see its meaning, and keep it for later.</p></li>
+<li><img src="img/app-board-ko.webp" width="624" height="1280" loading="lazy" alt="App screen: a board with photos of Hannah and J and two clue cards with notes in Korean."><p>See your clues and the people you have met on one board.</p></li>
+</ul></section>
+
+<section class="stories"><div class="wrap"><h2>Six mysteries, eight episodes each</h2>
+<div class="series"><div><h3 lang="en" dir="ltr">Wrong Number</h3><p>You have a new phone number. At night, it gets messages for someone else. Later, you get a photo of a boat that sank twenty years ago. Then postcards start to arrive, and your number is on every one.</p></div><ul><li><img src="img/old-number.svg" width="160" height="200" loading="lazy" alt=""><em>Free</em><span lang="en">The Old Number</span></li><li><img src="img/low-tide.svg" width="160" height="200" loading="lazy" alt=""><span lang="en">Low Tide</span></li><li><img src="img/wish-you-were-here.svg" width="160" height="200" loading="lazy" alt=""><span lang="en">Wish You Were Here</span></li></ul></div>
+<div class="series"><div><h3 lang="en" dir="ltr">Kind Regards</h3><p>You answer the night messages at a small mountain hotel. The guest in Room 301 writes every night at 3:05. But nobody has ever slept in the bed.</p></div><ul><li><img src="img/the-night-book.svg" width="160" height="200" loading="lazy" alt=""><span lang="en">The Night Book</span></li><li><img src="img/do-not-disturb.svg" width="160" height="200" loading="lazy" alt=""><span lang="en">Do Not Disturb</span></li><li><img src="img/if-we-do-not-hear-from-you.svg" width="160" height="200" loading="lazy" alt=""><span lang="en">If We Do Not Hear From You</span></li></ul></div>
+</div></section>
+
+<section class="price"><div class="wrap">
+<div><h2>The first story is free. All 8 episodes.</h2><p>No sign-up, no ads, no waiting between episodes. The app offers you the subscription only after you finish the first story.</p><div class="cta"><a class="btn" href="#play" data-play>Play the first minute</a><span class="soon">Coming soon to iPhone</span></div></div>
+<div class="sub"><p>A subscription opens the other five stories.</p><p class="sums"><span><b dir="ltr">$9.99</b> a month</span> <i>or</i> <span><b dir="ltr">$49.99</b> a year</span></p><p class="small">Prices for the US. In other countries, the App Store shows your price before you buy. You can cancel any time in your iPhone settings.</p></div>
+</div></section>
+
+<section class="faq"><div class="wrap"><h2>Questions</h2><div>
+<details><summary>Is my English good enough?</summary><p>If you can read short text messages in English, yes. The stories are in intermediate English (B1). You choose A2, B1 or B2 when you start, and that changes how much help you see.</p></details>
+<details><summary>When can I download it?</summary><p>The app isn’t on the App Store yet. We will put the link on this page when it is.</p></details>
+<details><summary>Do I have to speak out loud?</summary><p>No. You can skip every speaking task, for example when you are on a train.</p></details>
+<details><summary>Do I need an account?</summary><p>No. If you want to continue on another iPhone, you can sign in with Apple. Then your progress is copied to your own iCloud.</p></details>
+<details><summary>Are the voices real people?</summary><p>No. The voices are made with AI, one voice for each character. You can slow them down.</p></details>
+<details><summary>Can my teenager play?</summary><p>Yes, from about age 12. There are secrets and suspense, but no violence.</p></details>
+<details><summary>Will I speak perfect English after this?</summary><p>No app can promise that. You will read, listen, write and speak, and you will meet useful phrases again and again.</p></details>
+<details><summary>Is there an Android version?</summary><p>No. The app is only for iPhone.</p></details>
+</div></div></section>
 </main>
-<footer><div class="wrap"><span>© 2026 <span class="todo">developer name</span></span><span><span class="todo">support email</span></span></div></footer>
+
+<section class="dawn"><svg class="coast" viewBox="0 0 1440 320" aria-hidden="true"><circle cx="330" cy="190" r="104" fill="#fbdcae"/><use href="#harbor"/></svg><svg class="head" viewBox="0 0 360 320" aria-hidden="true"><g transform="translate(-537 -216)scale(2.3)"><path d="M390 118C372 116 352 124 334 138C312 154 286 166 250 181H390Z" style="fill:var(--l0)"/></g><path d="M291 72l4-62h14l4 62z" style="fill:var(--l1)"/><path d="M289 10h26v-5h-26zM294 5h16v-13h-16zM292 -8l10 -8 10 8z" style="fill:var(--l1)"/></svg>
+<div class="wrap"><h2>It’s morning, and Mia still hasn’t answered.</h2><p>Her sister needs somebody who reads carefully.</p><div class="cta"><a class="btn" href="#play" data-play>Play the first minute</a><span class="soon">Coming soon to iPhone</span></div></div></section>
+<footer><div class="wrap"><nav aria-label="Help and rules"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav><span>© 2026 <bdi lang="en">Vadym Liashchevskyi, Türkiye</bdi></span><span><span class="todo">support email</span></span></div></footer>
+
+<template id="face"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 48c2-9 8-13 16-13s14 4 16 13z" fill="#5fb3a8"/><path d="M19 35l5 5 5-5" fill="#fff"/><rect x="21" y="27" width="6" height="7" fill="#e8b48f"/><path d="M13 21c0-8 5-13 11-13s11 5 11 13c0 3-1 6-2 7l-2-9-14 0-2 9c-1-1-2-4-2-7z" fill="#a4441f"/><circle cx="24" cy="21" r="9" fill="#f0c19c"/><path d="M15 19c1-6 5-9 9-9s8 3 9 9c-4-1-9-3-12-6-1 3-3 5-6 6z" fill="#a4441f"/><path d="M33 14c4 0 6 3 5 8-1-2-3-4-5-4z" fill="#a4441f"/><circle cx="21" cy="22" r="1" fill="#3a2418"/><circle cx="27" cy="22" r="1" fill="#3a2418"/><path d="M22 26q2 1 4 0" stroke="#b5654a" stroke-width="1" fill="none" stroke-linecap="round"/></svg></template>
+<script type="application/json" id="ui">{"play": "Play the first minute", "unknownNumber": "Unknown number", "contactSaved": "Contact saved", "tReply": "Choose your reply", "tPhrase": "One phrase matters here. Tap “get in touch” in the last message.", "tPhraseSkip": "I know this phrase", "tVoice": "Hannah sent a voice message. Listen first.", "tVoicePlay": "Play the message", "tVoiceSkip": "I can’t listen now. Show the text.", "tVoiceBusy": "Listening…", "tVoiceAgain": "Listen again", "tClue": "What did Hannah find at Mia’s apartment?", "tRight": "Right: “nobody answered the door… Her car wasn’t there either.” “Not… either” means “also not.”", "tWrongCar": "Hannah says, “Her car wasn’t there either.” So there was no car. Try again.", "tWrongDoor": "Hannah says nobody answered the door. Try again.", "tContinue": "Continue", "tBack": "Back to the chat", "tOpen": "Open the message", "tNew": "It’s Wednesday, 3:02 AM. A new message, and not from Hannah.", "endTitle": "Who is J? And who is “her”?", "endText": "The whole first story is free: 8 episodes.", "again": "Play again", "glossIn": "Meaning in", "playLabel": "Play Hannah’s voice message", "stopLabel": "Stop"}</script>
+<script src="demo.js" data-root="" defer></script>
 </body>
 </html>
