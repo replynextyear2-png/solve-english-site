@@ -45,6 +45,8 @@ def page(t):
 
     def word(m): used.add(m[1]); return esc(t[m[1]])
     s = re.sub(r'\{\{(\w+)\}\}', word, s)
+    # each word of the headline rises on its own; words stay whole for screen readers and search
+    s = re.sub(r'(<h1>)(.*?)(</h1>)', lambda m: m[1] + ' '.join(f'<span class="w"><span style="--i:{i}">{w}</span></span>' for i, w in enumerate(m[2].split())) + m[3], s)
     left = set(t) - used - set(demo) - {'get', 'soon', 'freeNote'}
     if left: print(lang, 'strings nobody uses:', sorted(left))
     return s

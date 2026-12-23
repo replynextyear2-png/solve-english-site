@@ -1,13 +1,11 @@
 {
   "lang": "en",
   "dir": "ltr",
-
   "title": "Solve English: learn English by solving a mystery",
   "description": "An iPhone mystery game for adults who are learning English. Read messages meant for someone else, hear the voices, find the clues. The first story is free.",
   "ogTitle": "Learn English by reading someone else’s messages",
   "ogDescription": "A mystery game for iPhone. Play the first minute here.",
   "skip": "Skip to the main content",
-
   "h1": "Learn English by reading someone else’s messages",
   "lead": "Solve English is a mystery game for iPhone, for adults with intermediate English. A woman is missing. Her sister is writing to your number. The clues are in the English.",
   "why": "No word drills. You learn a phrase because you need it to find her.",
@@ -15,7 +13,6 @@
   "get": "Get the app for iPhone",
   "soon": "Coming soon to iPhone",
   "freeNote": "The first story is free.",
-
   "chatLabel": "Playable demo: the first messages of story 1",
   "unknownNumber": "Unknown number",
   "contactSaved": "Contact saved",
@@ -42,14 +39,12 @@
   "glossIn": "Meaning in",
   "playLabel": "Play Hannah’s voice message",
   "stopLabel": "Stop",
-
   "phraseTitle": "“Get in touch” comes back ten times",
   "phraseText": "That is how you learn here. You don’t repeat a phrase in a list. You meet it again in a new message, from a new person, until it feels normal. These are five of the ten times in story 1.",
   "whoYou": "You",
   "phraseAsk": "Later, the app asks you for a phrase. What did Hannah write at 2:13? It means “answer the phone”.",
   "phraseShow": "Show the missing phrase",
   "phraseAfter": "Your phrases return for review after 1 day, 3 days, a week, and then less and less often.",
-
   "appTitle": "The story is in English.\nThe help is in your language.",
   "appLangs": "Hints and menus in",
   "app1": "Tap a message you don’t understand to see it in your language.",
@@ -62,14 +57,12 @@
   "app4alt": "App screen: a card for the phrase “get in touch” with its meaning in Arabic.",
   "app5": "See your clues and the people you have met on one board.",
   "app5alt": "App screen: photos for the people in the case, and clue cards with notes in Korean.",
-
   "storiesTitle": "Six mysteries, eight episodes each",
   "s1": "Wrong Number",
   "s1text": "You have a new phone number. At night, it gets messages for someone else. Later, you get a photo of a boat that sank twenty years ago. Then postcards start to arrive, and your number is on every one.",
   "s2": "Kind Regards",
   "s2text": "You answer the night messages at a small mountain hotel. The guest in Room 301 writes every night at 3:05. But nobody has ever slept in the bed.",
   "coverFree": "Free",
-
   "priceTitle": "The first story is free.\nAll 8 episodes.",
   "priceText": "No sign-up, no ads, no waiting between episodes. The app offers you the subscription only after you finish the first story.",
   "priceSub": "A subscription opens the other five stories.",
@@ -77,24 +70,56 @@
   "year": "a year",
   "or": "or",
   "priceNote": "Prices for the US. In other countries, the App Store shows your price before you buy. You can cancel any time in your iPhone settings.",
-
   "faqTitle": "Questions",
   "faq": [
-    ["Is my English good enough?", "If you can read short text messages in English, yes. The stories are in intermediate English (B1). You choose A2, B1 or B2 when you start, and that changes how much help you see."],
-    ["When can I download it?", "The app isn’t on the App Store yet. We will put the link on this page when it is.", "soon"],
-    ["Do I have to speak out loud?", "No. You can skip every speaking task, for example when you are on a train."],
-    ["Do I need an account?", "No. If you want to continue on another iPhone, you can sign in with Apple. Then your progress is copied to your own iCloud."],
-    ["Are the voices real people?", "No. The voices are made with AI, one voice for each character. You can slow them down."],
-    ["Can my teenager play?", "Yes, from about age 12. There are secrets and suspense, but no violence."],
-    ["Will I speak perfect English after this?", "No app can promise that. You will read, listen, write and speak, and you will meet useful phrases again and again."],
-    ["Is there an Android version?", "No. The app is only for iPhone."]
+    [
+      "Is my English good enough?",
+      "If you can read short text messages in English, yes. The stories are in intermediate English (B1). You choose A2, B1 or B2 when you start, and that changes how much help you see."
+    ],
+    [
+      "When can I download it?",
+      "The app isn’t on the App Store yet. We will put the link on this page when it is.",
+      "soon"
+    ],
+    [
+      "Do I have to speak out loud?",
+      "No. You can skip every speaking task, for example when you are on a train."
+    ],
+    [
+      "Do I need an account?",
+      "No. If you want to continue on another iPhone, you can sign in with Apple. Then your progress is copied to your own iCloud."
+    ],
+    [
+      "Are the voices real people?",
+      "No. The voices are made with AI, one voice for each character. You can slow them down."
+    ],
+    [
+      "Can my teenager play?",
+      "Yes. The app is rated 9+, but the stories are written for adults and older teenagers. There are secrets and suspense, but no violence."
+    ],
+    [
+      "Will I speak perfect English after this?",
+      "No app can promise that. You will read, listen, write and speak, and you will meet useful phrases again and again."
+    ],
+    [
+      "Is there an Android version?",
+      "No. The app is only for iPhone."
+    ]
   ],
-
   "lastTitle": "It’s morning, and Mia still hasn’t answered.",
   "lastText": "Her sister needs somebody who reads carefully.",
-
   "support": "Support",
   "privacy": "Privacy",
   "terms": "Terms",
-  "footNav": "Help and rules"
+  "footNav": "Help and rules",
+  "scenePause": "Pause",
+  "scenePlay": "Play",
+  "sceneGo": "Show message",
+  "torchTitle": "Three phrases are hidden in this room",
+  "torchText": "Move the light and tap each phrase you find. All three are from the first story.",
+  "torchOn": "Turn on the light",
+  "torchDone": "All three found. The app works the same way: you look closely, and you learn.",
+  "find1": "extremely worried",
+  "find2": "to panic, to lose control of your feelings",
+  "find3": "to answer the phone"
 }

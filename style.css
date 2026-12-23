@@ -5,7 +5,7 @@
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{color-scheme:dark;-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;background:var(--bg);color:#fff;font:400 18px/1.5 var(--ui);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body{margin:0;color:#fff;font:400 18px/1.5 var(--ui);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:var(--ice);text-underline-offset:3px}
 img{display:block}
 :focus-visible{outline:2px solid var(--ice);outline-offset:4px}

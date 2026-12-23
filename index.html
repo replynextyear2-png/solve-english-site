@@ -20,19 +20,22 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/librecaslon-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="img/film/night-m.webp" imagesrcset="img/film/night-m.webp 1440w, img/film/night.webp 2560w" imagesizes="(min-width:960px) 112vw, 280vw" fetchpriority="high">
+<link rel="preload" as="image" href="img/film/night-m.webp" imagesrcset="img/film/night-m.webp 1440w, img/film/night.webp 2560w" imagesizes="(min-width:960px) 102vw, 280vw" fetchpriority="high">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="home.css">
+<noscript><style>.torch,.reel,.clock,.finds span,#lights{display:none}.finds li div{display:block!important;opacity:1;visibility:visible;transform:none}</style></noscript>
 </head>
 <body>
 <a class="jump" href="#main">Skip to the main content</a>
+<div class="sky" aria-hidden="true"><i></i><i></i></div>
+<div class="clock" id="clock" aria-hidden="true"><i></i><b>2:13 AM</b></div>
 <div class="night">
-<div class="shot" aria-hidden="true"><img src="img/film/night-m.webp" srcset="img/film/night-m.webp 1440w, img/film/night.webp 2560w" sizes="(min-width:960px) 112vw, 280vw" width="2560" height="1440" alt="" fetchpriority="high"></div>
+<div class="shot" aria-hidden="true"><div class="pic" id="pic"><img src="img/film/night-m.webp" srcset="img/film/night-m.webp 1440w, img/film/night.webp 2560w" sizes="(min-width:960px) 102vw, 280vw" width="2560" height="1440" alt="" fetchpriority="high"><canvas id="rain"></canvas><i class="lamp"></i><i class="town"></i><i class="glow"></i></div></div>
 <header><div class="wrap"><a class="name" href="./">Solve English</a></div></header>
 <main id="main">
 <div class="wrap hero">
 <div class="say">
-<h1>Learn English by reading someone else’s messages</h1>
+<h1><span class="w"><span style="--i:0">Learn</span></span> <span class="w"><span style="--i:1">English</span></span> <span class="w"><span style="--i:2">by</span></span> <span class="w"><span style="--i:3">reading</span></span> <span class="w"><span style="--i:4">someone</span></span> <span class="w"><span style="--i:5">else’s</span></span> <span class="w"><span style="--i:6">messages</span></span></h1>
 <p class="lead">Solve English is a mystery game for iPhone, for adults with intermediate English. A woman is missing. Her sister is writing to your number. The clues are in the English.</p>
 <p class="why">No word drills. You learn a phrase because you need it to find her.</p>
 <div class="cta"><a class="btn" href="#play" data-play>Play the first minute</a><span class="soon">Coming soon to iPhone</span></div>
@@ -53,15 +56,24 @@
 
 <section class="back" id="back">
 <div class="wrap txt"><h2>“Get in touch” comes back ten times</h2><p>That is how you learn here. You don’t repeat a phrase in a list. You meet it again in a new message, from a new person, until it feels normal. These are five of the ten times in story 1.</p></div>
-<div class="scenes" lang="en" dir="ltr"><ul class="scenes-in stage">
-<li><img src="img/film/door.webp" width="1280" height="720" loading="lazy" alt=""><span class="l">Nobody can</span> <b>get in touch</b> <span class="r">with her.</span><span class="who"><img src="img/film/who-hannah.webp" width="40" height="40" loading="lazy" alt=""><span dir="auto">Hannah</span></span></li>
+<div class="wrap"><div class="scenes" id="scenes"><ul class="stage" lang="en" dir="ltr">
+<li class="on"><img src="img/film/door.webp" width="1280" height="720" loading="lazy" alt=""><span class="l">Nobody can</span> <b>get in touch</b> <span class="r">with her.</span><span class="who"><img src="img/film/who-hannah.webp" width="40" height="40" loading="lazy" alt=""><span dir="auto">Hannah</span></span></li>
 <li><img src="img/film/night-m.webp" width="1280" height="720" loading="lazy" alt=""><span class="l">Sure. If anyone</span> <b>gets in touch,</b> <span class="r">I’ll let you know.</span><span class="who"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="19" r="6.5" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M12 38c1-8 6-11 12-11s11 3 12 11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span dir="auto">You</span></span></li>
 <li><img src="img/film/car.webp" width="1280" height="720" loading="lazy" alt=""><span class="l">If he</span> <b>gets in touch</b> <span class="r">again, I want to know</span><span class="who"><img src="img/film/who-hannah.webp" width="40" height="40" loading="lazy" alt=""><span dir="auto">Hannah</span></span></li>
 <li><img src="img/film/room.webp" width="1280" height="720" loading="lazy" alt=""><span class="l"></span> <b>Get in touch</b> <span class="r">if you ever need a reference!</span><span class="who"><img src="img/film/who-whitaker.webp" width="40" height="40" loading="lazy" alt=""><span dir="auto">D. Whitaker</span></span></li>
 <li><img src="img/film/station.webp" width="1280" height="720" loading="lazy" alt=""><span class="l">After all this time, NOW he wants to</span> <b>get in touch?</b> <span class="r"></span><span class="who"><img src="img/film/who-hannah.webp" width="40" height="40" loading="lazy" alt=""><span dir="auto">Hannah</span></span></li>
-</ul></div>
+</ul><div class="reel"><button type="button" class="pause" id="pause" data-pause="Pause" data-resume="Play" aria-label="Pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M7 5h3.5v14H7zM13.500 5H17v14h-3.500z"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button><div class="segs" id="segs"><button type="button" aria-label="Show message 1"><i></i></button><button type="button" aria-label="Show message 2"><i></i></button><button type="button" aria-label="Show message 3"><i></i></button><button type="button" aria-label="Show message 4"><i></i></button><button type="button" aria-label="Show message 5"><i></i></button></div></div></div></div>
 <div class="wrap recall"><p>Later, the app asks you for a phrase. What did Hannah write at 2:13? It means “answer the phone”.</p><p class="gapline" lang="en" dir="ltr">Please <button id="gap" type="button" aria-label="Show the missing phrase"><span>pick up</span></button>. I’ve been calling you all day</p><p class="small">Your phrases return for review after 1 day, 3 days, a week, and then less and less often.</p></div>
 </section>
+
+<section class="room" id="room"><div class="wrap">
+<div class="txt"><h2>Three phrases are hidden in this room</h2><p>Move the light and tap each phrase you find. All three are from the first story.</p></div>
+<div class="dark" id="dark" lang="en" dir="ltr"><img src="img/film/room-lit.webp" width="1280" height="720" loading="lazy" alt="">
+<button type="button" class="w1" data-w="0">worried sick</button><button type="button" class="w2" data-w="1">freak out</button><button type="button" class="w3" data-w="2">pick up</button>
+<i class="torch" id="torch" aria-hidden="true"></i></div>
+<ul class="finds" id="finds" aria-live="polite"><li><span>?</span><div><b lang="en" dir="ltr">worried sick</b><p>extremely worried</p><q lang="en" dir="ltr">I’m just worried sick.</q></div></li><li><span>?</span><div><b lang="en" dir="ltr">freak out</b><p>to panic, to lose control of your feelings</p><q lang="en" dir="ltr">I’m trying not to freak out.</q></div></li><li><span>?</span><div><b lang="en" dir="ltr">pick up</b><p>to answer the phone</p><q lang="en" dir="ltr">Why won’t you pick up??</q></div></li></ul>
+<p class="done" id="found" data-done="All three found. The app works the same way: you look closely, and you learn."><button type="button" class="link" id="lights">Turn on the light</button></p>
+</div></section>
 
 <section class="app"><div class="wrap"><h2>The story is in English.
 The help is in your language.</h2>
@@ -92,18 +104,19 @@ All 8 episodes.</h2><p>No sign-up, no ads, no waiting between episodes. The app 
 <details><summary>Do I have to speak out loud?</summary><p>No. You can skip every speaking task, for example when you are on a train.</p></details>
 <details><summary>Do I need an account?</summary><p>No. If you want to continue on another iPhone, you can sign in with Apple. Then your progress is copied to your own iCloud.</p></details>
 <details><summary>Are the voices real people?</summary><p>No. The voices are made with AI, one voice for each character. You can slow them down.</p></details>
-<details><summary>Can my teenager play?</summary><p>Yes, from about age 12. There are secrets and suspense, but no violence.</p></details>
+<details><summary>Can my teenager play?</summary><p>Yes. The app is rated 9+, but the stories are written for adults and older teenagers. There are secrets and suspense, but no violence.</p></details>
 <details><summary>Will I speak perfect English after this?</summary><p>No app can promise that. You will read, listen, write and speak, and you will meet useful phrases again and again.</p></details>
 <details><summary>Is there an Android version?</summary><p>No. The app is only for iPhone.</p></details>
 </div></div></section>
 </main>
 
-<section class="dawn"><div class="shot" aria-hidden="true"><img src="img/film/morning-m.webp" srcset="img/film/morning-m.webp 1440w, img/film/morning.webp 2560w" sizes="(min-width:960px) 112vw, 280vw" width="2560" height="1440" alt="" loading="lazy"></div>
+<section class="dawn"><div class="shot" aria-hidden="true"><img src="img/film/morning-m.webp" srcset="img/film/morning-m.webp 1440w, img/film/morning.webp 2560w" sizes="(min-width:960px) 112vw, 280vw" width="2560" height="1440" alt="" loading="lazy"><i class="sun"></i></div>
 <div class="wrap"><h2>It’s morning, and Mia still hasn’t answered.</h2><p>Her sister needs somebody who reads carefully.</p><div class="cta"><a class="btn" href="#play" data-play>Play the first minute</a><span class="soon">Coming soon to iPhone</span></div></div></section>
 <footer><div class="wrap"><nav aria-label="Help and rules"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav><span>© 2026 <bdi lang="en">Vadym Liashchevskyi, Türkiye</bdi></span><span><a href="mailto:support@solveenglish.com">support@solveenglish.com</a></span></div></footer>
 
 <template id="face"><img src="img/film/who-hannah.webp" width="44" height="44" alt=""></template>
 <script type="application/json" id="ui">{"play": "Play the first minute", "unknownNumber": "Unknown number", "contactSaved": "Contact saved", "tReply": "Choose your reply", "tPhrase": "One phrase matters here. Tap “get in touch” in the last message.", "tPhraseSkip": "I know this phrase", "tVoice": "Hannah sent a voice message. Listen first.", "tVoicePlay": "Play the message", "tVoiceSkip": "I can’t listen now. Show the text.", "tVoiceBusy": "Listening…", "tVoiceAgain": "Listen again", "tClue": "What did Hannah find at Mia’s apartment?", "tRight": "Right: “nobody answered the door… Her car wasn’t there either.” “Not… either” means “also not.”", "tWrongCar": "Hannah says, “Her car wasn’t there either.” So there was no car. Try again.", "tWrongDoor": "Hannah says nobody answered the door. Try again.", "tContinue": "Continue", "tBack": "Back to the chat", "tOpen": "Open the message", "tNew": "It’s Wednesday, 3:02 AM. A new message, and not from Hannah.", "endTitle": "Who is J? And who is “her”?", "endText": "The whole first story is free: 8 episodes.", "again": "Play again", "glossIn": "Meaning in", "playLabel": "Play Hannah’s voice message", "stopLabel": "Stop"}</script>
 <script src="demo.js" data-root="" defer></script>
+<script src="motion.js" defer></script>
 </body>
 </html>

@@ -20,14 +20,17 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="{{root}}fonts/librecaslon-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="{{root}}img/film/night-m.webp" imagesrcset="{{root}}img/film/night-m.webp 1440w, {{root}}img/film/night.webp 2560w" imagesizes="(min-width:960px) 112vw, 280vw" fetchpriority="high">
+<link rel="preload" as="image" href="{{root}}img/film/night-m.webp" imagesrcset="{{root}}img/film/night-m.webp 1440w, {{root}}img/film/night.webp 2560w" imagesizes="(min-width:960px) 102vw, 280vw" fetchpriority="high">
 <link rel="stylesheet" href="{{root}}style.css">
 <link rel="stylesheet" href="{{root}}home.css">
+<noscript><style>.torch,.reel,.clock,.finds span,#lights{display:none}.finds li div{display:block!important;opacity:1;visibility:visible;transform:none}</style></noscript>
 </head>
 <body>
 <a class="jump" href="#main">{{skip}}</a>
+<div class="sky" aria-hidden="true"><i></i><i></i></div>
+<div class="clock" id="clock" aria-hidden="true"><i></i><b>2:13 AM</b></div>
 <div class="night">
-<div class="shot" aria-hidden="true"><img src="{{root}}img/film/night-m.webp" srcset="{{root}}img/film/night-m.webp 1440w, {{root}}img/film/night.webp 2560w" sizes="(min-width:960px) 112vw, 280vw" width="2560" height="1440" alt="" fetchpriority="high"></div>
+<div class="shot" aria-hidden="true"><div class="pic" id="pic"><img src="{{root}}img/film/night-m.webp" srcset="{{root}}img/film/night-m.webp 1440w, {{root}}img/film/night.webp 2560w" sizes="(min-width:960px) 102vw, 280vw" width="2560" height="1440" alt="" fetchpriority="high"><canvas id="rain"></canvas><i class="lamp"></i><i class="town"></i><i class="glow"></i></div></div>
 <header><div class="wrap"><a class="name" href="./">Solve English</a></div></header>
 <main id="main">
 <div class="wrap hero">
@@ -53,15 +56,24 @@
 
 <section class="back" id="back">
 <div class="wrap txt"><h2>{{phraseTitle}}</h2><p>{{phraseText}}</p></div>
-<div class="scenes" lang="en" dir="ltr"><ul class="scenes-in stage">
-<li><img src="{{root}}img/film/door.webp" width="1280" height="720" loading="lazy" alt=""><span class="l">Nobody can</span> <b>get in touch</b> <span class="r">with her.</span><span class="who"><img src="{{root}}img/film/who-hannah.webp" width="40" height="40" loading="lazy" alt=""><span dir="auto">Hannah</span></span></li>
+<div class="wrap"><div class="scenes" id="scenes"><ul class="stage" lang="en" dir="ltr">
+<li class="on"><img src="{{root}}img/film/door.webp" width="1280" height="720" loading="lazy" alt=""><span class="l">Nobody can</span> <b>get in touch</b> <span class="r">with her.</span><span class="who"><img src="{{root}}img/film/who-hannah.webp" width="40" height="40" loading="lazy" alt=""><span dir="auto">Hannah</span></span></li>
 <li><img src="{{root}}img/film/night-m.webp" width="1280" height="720" loading="lazy" alt=""><span class="l">Sure. If anyone</span> <b>gets in touch,</b> <span class="r">I’ll let you know.</span><span class="who"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="19" r="6.5" fill="none" stroke="#fff" stroke-width="2.6"/><path d="M12 38c1-8 6-11 12-11s11 3 12 11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span dir="auto">{{whoYou}}</span></span></li>
 <li><img src="{{root}}img/film/car.webp" width="1280" height="720" loading="lazy" alt=""><span class="l">If he</span> <b>gets in touch</b> <span class="r">again, I want to know</span><span class="who"><img src="{{root}}img/film/who-hannah.webp" width="40" height="40" loading="lazy" alt=""><span dir="auto">Hannah</span></span></li>
 <li><img src="{{root}}img/film/room.webp" width="1280" height="720" loading="lazy" alt=""><span class="l"></span> <b>Get in touch</b> <span class="r">if you ever need a reference!</span><span class="who"><img src="{{root}}img/film/who-whitaker.webp" width="40" height="40" loading="lazy" alt=""><span dir="auto">D. Whitaker</span></span></li>
 <li><img src="{{root}}img/film/station.webp" width="1280" height="720" loading="lazy" alt=""><span class="l">After all this time, NOW he wants to</span> <b>get in touch?</b> <span class="r"></span><span class="who"><img src="{{root}}img/film/who-hannah.webp" width="40" height="40" loading="lazy" alt=""><span dir="auto">Hannah</span></span></li>
-</ul></div>
+</ul><div class="reel"><button type="button" class="pause" id="pause" data-pause="{{scenePause}}" data-resume="{{scenePlay}}" aria-label="{{scenePause}}"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pa" d="M7 5h3.5v14H7zM13.500 5H17v14h-3.500z"/><path class="pl" d="M8 5l11 7-11 7z"/></svg></button><div class="segs" id="segs"><button type="button" aria-label="{{sceneGo}} 1"><i></i></button><button type="button" aria-label="{{sceneGo}} 2"><i></i></button><button type="button" aria-label="{{sceneGo}} 3"><i></i></button><button type="button" aria-label="{{sceneGo}} 4"><i></i></button><button type="button" aria-label="{{sceneGo}} 5"><i></i></button></div></div></div></div>
 <div class="wrap recall"><p>{{phraseAsk}}</p><p class="gapline" lang="en" dir="ltr">Please <button id="gap" type="button" aria-label="{{phraseShow}}"><span>pick up</span></button>. I’ve been calling you all day</p><p class="small">{{phraseAfter}}</p></div>
 </section>
+
+<section class="room" id="room"><div class="wrap">
+<div class="txt"><h2>{{torchTitle}}</h2><p>{{torchText}}</p></div>
+<div class="dark" id="dark" lang="en" dir="ltr"><img src="{{root}}img/film/room-lit.webp" width="1280" height="720" loading="lazy" alt="">
+<button type="button" class="w1" data-w="0">worried sick</button><button type="button" class="w2" data-w="1">freak out</button><button type="button" class="w3" data-w="2">pick up</button>
+<i class="torch" id="torch" aria-hidden="true"></i></div>
+<ul class="finds" id="finds" aria-live="polite"><li><span>?</span><div><b lang="en" dir="ltr">worried sick</b><p>{{find1}}</p><q lang="en" dir="ltr">I’m just worried sick.</q></div></li><li><span>?</span><div><b lang="en" dir="ltr">freak out</b><p>{{find2}}</p><q lang="en" dir="ltr">I’m trying not to freak out.</q></div></li><li><span>?</span><div><b lang="en" dir="ltr">pick up</b><p>{{find3}}</p><q lang="en" dir="ltr">Why won’t you pick up??</q></div></li></ul>
+<p class="done" id="found" data-done="{{torchDone}}"><button type="button" class="link" id="lights">{{torchOn}}</button></p>
+</div></section>
 
 <section class="app"><div class="wrap"><h2>{{appTitle}}</h2>
 <p class="langs">{{appLangs}} <span lang="ja">日本語</span>, <span lang="ko">한국어</span>, <span lang="ar" dir="rtl">العربية</span>, <span lang="es">Español</span>, <span lang="pt">Português</span>, <span lang="tr">Türkçe</span>, <span lang="ru">Русский</span>, <span lang="en">English</span>.</p></div>
@@ -88,12 +100,13 @@
 </div></div></section>
 </main>
 
-<section class="dawn"><div class="shot" aria-hidden="true"><img src="{{root}}img/film/morning-m.webp" srcset="{{root}}img/film/morning-m.webp 1440w, {{root}}img/film/morning.webp 2560w" sizes="(min-width:960px) 112vw, 280vw" width="2560" height="1440" alt="" loading="lazy"></div>
+<section class="dawn"><div class="shot" aria-hidden="true"><img src="{{root}}img/film/morning-m.webp" srcset="{{root}}img/film/morning-m.webp 1440w, {{root}}img/film/morning.webp 2560w" sizes="(min-width:960px) 112vw, 280vw" width="2560" height="1440" alt="" loading="lazy"><i class="sun"></i></div>
 <div class="wrap"><h2>{{lastTitle}}</h2><p>{{lastText}}</p><div class="cta">{{cta:last}}</div></div></section>
 <footer><div class="wrap"><nav aria-label="{{footNav}}"><a href="{{root}}support.html">{{support}}</a><a href="{{root}}privacy.html">{{privacy}}</a><a href="{{root}}terms.html">{{terms}}</a></nav><span>© 2026 <bdi lang="en">{{dev}}, {{country}}</bdi></span><span>{{mail}}</span></div></footer>
 {{stick}}
 <template id="face"><img src="{{root}}img/film/who-hannah.webp" width="44" height="44" alt=""></template>
 <script type="application/json" id="ui">{{demo}}</script>
 <script src="{{root}}demo.js" data-root="{{root}}" defer></script>
+<script src="{{root}}motion.js" defer></script>
 </body>
 </html>
