@@ -50,7 +50,7 @@
   "phraseShow": "Show the missing phrase",
   "phraseAfter": "Your phrases return for review after 1 day, 3 days, a week, and then less and less often.",
 
-  "appTitle": "The story is in English. The help is in your language.",
+  "appTitle": "The story is in English.\nThe help is in your language.",
   "appLangs": "Hints and menus in",
   "app1": "Tap a message you don’t understand to see it in your language.",
   "app1alt": "App screen: a chat in English. One message is open and its Japanese translation is under it.",
@@ -70,7 +70,7 @@
   "s2text": "You answer the night messages at a small mountain hotel. The guest in Room 301 writes every night at 3:05. But nobody has ever slept in the bed.",
   "coverFree": "Free",
 
-  "priceTitle": "The first story is free. All 8 episodes.",
+  "priceTitle": "The first story is free.\nAll 8 episodes.",
   "priceText": "No sign-up, no ads, no waiting between episodes. The app offers you the subscription only after you finish the first story.",
   "priceSub": "A subscription opens the other five stories.",
   "month": "a month",

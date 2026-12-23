@@ -147,7 +147,20 @@
   document.querySelectorAll('[data-play]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); if (tray.classList.contains('end')) restart(); chat.scrollIntoView({ behavior: still ? 'auto' : 'smooth', block: innerWidth < 900 ? 'start' : 'center' }); chat.focus({ preventScroll: true }); }));
   addEventListener('visibilitychange', () => { if (document.hidden) au.pause(); });
 
-  // the hidden phrase in the pink part
+  // one phrase, five scenes: scrolling changes the scene, the phrase stays in its place
+  const part = $('back'), scenes = [...part.querySelectorAll('.stage li')], rail = part.querySelector('.scenes');
+  if (!still) {
+    part.classList.add('live'); let on = -1, asked = 0;
+    const look = () => {
+      asked = 0; const r = rail.getBoundingClientRect(), n = scenes.length, at = Math.max(0, Math.min(n - 1, Math.floor(-r.top / (r.height - innerHeight) * n)));
+      if (at === on) return; scenes.forEach((x, i) => { x.classList.toggle('was', i === on); x.classList.toggle('on', i === at); }); on = at;
+    };
+    addEventListener('scroll', () => { if (!asked) asked = requestAnimationFrame(look); }, { passive: true }); addEventListener('resize', look); look();
+    // the pictures of all scenes are ready before the first change
+    new IntersectionObserver((e, o) => { if (e.some(x => x.isIntersecting)) { scenes.forEach(x => { x.querySelector('img').loading = 'eager'; }); o.disconnect(); } }, { rootMargin: '1200px' }).observe(rail);
+  }
+
+  // the hidden phrase under the scenes
   const gap = $('gap'); gap.onclick = () => { gap.classList.add('open'); gap.removeAttribute('aria-label'); };
   // the install bar on phones, only when the app is out
   const stick = document.querySelector('.stick'); if (stick) new IntersectionObserver(([e]) => { stick.hidden = e.isIntersecting || e.boundingClientRect.top > 0; }).observe(document.querySelector('.hero'));
