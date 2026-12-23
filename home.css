@@ -139,7 +139,7 @@ header .wrap{padding-top:14px}
 
 /* ---- the real app ---- */
 .app{padding-top:clamp(90px,10vw,150px)}
-.app h2,.price h2{white-space:pre-line}
+.app h2,.stories h2,.price h2{white-space:pre-line}
 .app .langs{margin:20px 0 0;color:var(--soft)}.app .langs span{color:#fff;white-space:nowrap}
 .shots{list-style:none;margin:48px 0 0;padding:0 var(--side) 10px;display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--side);scrollbar-width:none}
 .shots::-webkit-scrollbar{display:none}
