@@ -4,7 +4,7 @@
 .sky{background:#122a3c}.sky i:first-child{background:radial-gradient(120% 80% at 80% 0,#2c5676,#1b384e 60%);opacity:.55}
 .sky i:last-child{background:linear-gradient(#1f435e,#2d5a7a 62%,#5b6277);opacity:0}
 .clock{position:fixed;z-index:6;bottom:max(14px,env(safe-area-inset-bottom));left:50%;translate:-50%;display:flex;align-items:center;gap:9px;padding:9px 15px 9px 11px;border-radius:30px;background:#122a3c;box-shadow:var(--frame);transition:opacity .4s;font:500 15px/1 var(--ui);font-variant-numeric:tabular-nums;pointer-events:none}
-.clock.wait{opacity:0}
+.clock:is(.wait,.off){opacity:0}
 .clock i{width:16px;height:16px;border-radius:50%;background:linear-gradient(115deg,#9bd8fc 50%,#ffb067 50%);background-size:250% 100%;box-shadow:0 0 12px #9bd8fc80}
 
 /* ---- first screen ---- */
@@ -69,6 +69,7 @@ header .wrap{padding-top:14px}
 .dur{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}.vt{margin:8px 0 2px}
 
 .tray{flex:none;padding:4px 16px max(20px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;max-height:68%;overflow-y:auto;animation:rise .4s var(--ease)}
+.tray>*{flex:none}
 .tray:empty{padding:0;min-height:20px}.tray:focus{outline:none}
 @keyframes rise{from{transform:translateY(12px);opacity:0}}
 .ask{margin:6px 0 4px;font-size:17px;line-height:1.35;color:var(--soft)}
@@ -195,7 +196,7 @@ header .wrap{padding-top:14px}
   .stick{display:none}
 }
 @media(min-width:960px){
-  .clock{bottom:auto;top:18px;left:auto;right:20px;translate:none}.clock.wait{opacity:1}
+  .clock{bottom:auto;top:18px;left:auto;right:20px;translate:none}.clock:is(.wait,.off){opacity:1}
   .night{--hh:clamp(640px,calc(100svh - 62px),900px)}
   .night .shot{height:calc(var(--hh) + 62px)}
   .pic{left:0;height:auto;width:102vw;margin:min(0px,calc(var(--hh) - 440px - 37.7vw)) 0 0 -1vw;-webkit-mask:linear-gradient(#000 60%,#0000 98%);mask:linear-gradient(#000 60%,#0000 98%)}

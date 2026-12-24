@@ -11,6 +11,7 @@
     if (t !== last) label.textContent = last = t; $('clock').classList.toggle('wait', scrollY < innerHeight * .9);
   };
   addEventListener('scroll', () => { if (!asked) asked = requestAnimationFrame(tick); }, { passive: true }); tick();
+  seen($('play'), on => $('clock').classList.toggle('off', on));   // on a phone it would lie over the answers
 
   // headings rise word by word, blocks come up once
   if (!still) {

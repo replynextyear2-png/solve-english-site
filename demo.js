@@ -110,7 +110,7 @@
     const why = el('p', 'why'); why.setAttribute('role', 'status');
     const opts = CLUE.map(([text, wrong]) => {
       const b = btn(text, 'opt', () => {
-        if (wrong) { b.disabled = true; b.classList.add('no'); why.className = 'why no'; why.textContent = wrong; b.after(why); requestAnimationFrame(down); return; }
+        if (wrong) { b.disabled = true; b.classList.add('no'); why.className = 'why no'; why.textContent = wrong; b.after(why); requestAnimationFrame(() => { down(); why.scrollIntoView({ block: 'nearest' }); }); return; }
         opts.forEach(x => { x.disabled = true; if (x !== b) x.hidden = true; }); b.classList.add('yes'); why.className = 'why yes'; why.textContent = T.tRight; again.remove(); v.text();
         const c = btn(T.tContinue, 'btn', night); b.after(why, c); tray.focus({ preventScroll: true }); requestAnimationFrame(down);
       });
