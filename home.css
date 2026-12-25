@@ -189,7 +189,13 @@ header .wrap{padding-top:14px}
 .dawn .wrap{padding-top:clamp(96px,12vw,150px);padding-bottom:300px}
 .dawn h2{max-width:11em;font-size:clamp(46px,6vw,88px)}.dawn p{font-size:20px;margin:16px 0 0}
 
-.stick{position:fixed;inset-inline:0;bottom:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--panel);padding:10px 16px max(10px,env(safe-area-inset-bottom));font-size:15px;line-height:1.25}.stick .btn{padding:13px 20px;font-size:16px;min-height:48px}
+.stick{position:fixed;inset-inline:0;bottom:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--panel);padding:10px 16px max(10px,env(safe-area-inset-bottom));font-size:15px;line-height:1.25}.stick .btn{padding:13px 20px;font-size:16px;min-height:48px;white-space:nowrap;flex:none}
+/* on a phone the install bar takes the bottom edge: the clock stands above it, the last lines of the page scroll clear of it */
+@media(max-width:699px){
+  body:has(.stick:not([hidden])) .clock{bottom:calc(82px + env(safe-area-inset-bottom))}
+  body:has(.stick){padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+}
+@media(max-width:359px){.stick .btn{padding:13px 14px;font-size:15px}}
 
 @media(min-width:700px){
   .chat{max-width:420px;margin:64px auto 0;border-radius:36px;--h:660px}

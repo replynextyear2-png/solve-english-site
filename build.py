@@ -7,7 +7,7 @@ import html, json, pathlib, re, sys
 
 # Paste the App Store link here when the app is out, then run this file again.
 # While it is empty, the page says "Coming soon to iPhone" and its buttons lead to the playable demo.
-APP_STORE_URL = ''
+APP_STORE_URL = 'https://apps.apple.com/app/id6851100341'
 # Paste the support address here. While it is empty, all pages show a pink mark in its place.
 SUPPORT_EMAIL = "support@solveenglish.com"
 DEVELOPER, COUNTRY = 'Vadym Liashchevskyi', 'Türkiye'
